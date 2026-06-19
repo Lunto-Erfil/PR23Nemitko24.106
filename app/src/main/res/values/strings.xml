@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Medic</string>
+
+    <string name="onboarding_title_1">Анализы</string>
+    <string name="onboarding_desc_1">Эксперт сбор и получения проб</string>
+
+    <string name="onboarding_title_2">Уведомления</string>
+    <string name="onboarding_desc_2">Вы быстро узнаете о результатах</string>
+
+    <string name="onboarding_title_3">Мониторинг</string>
+    <string name="onboarding_desc_3">Наши врачи всегда наблюдают за вашими показателями здоровья</string>
+
+    <string name="skip">Пропустить</string>
+    <string name="next">Далее</string>
+    <string name="get_started">Начать</string>
+
+    <string name="auth_title">Вход и регистрация</string>
+    <string name="login_tab">Вход</string>
+    <string name="register_tab">Регистрация</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Пароль</string>
+    <string name="name_hint">Имя</string>
+    <string name="login_button">Войти</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="or_divider">или</string>
+    <string name="welcome_back">С возвращением!</string>
+    <string name="create_account">Создайте аккаунт</string>
+</resources>
